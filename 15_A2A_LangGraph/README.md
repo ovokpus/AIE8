@@ -86,11 +86,17 @@ Do this by creating a Simple Agent that can make API calls to the 🤖Agent Node
 
 What are the core components of an `AgentCard`?
 
+##### ✅ Answer:
+
+<br />
+
 ### ❓ Question #2:
 
 Why is A2A (and other such protocols) important in your own words?
 
-### 🚧 Advanced Build:
+##### ✅ Answer:
+
+<br /><br />
 
 <details>
 <summary>🚧 Advanced Build 🚧 (OPTIONAL - <i>open this section for the requirements</i>)</summary>
@@ -132,27 +138,29 @@ This contains:
 ## Main Homework Assignment
 
 Follow these steps to prepare and submit your homework assignment:
-1. Create a branch of your `AIE7` repo to track your changes. Example command: `git checkout -b s15-assignment`
+1. Create a branch of your `AIE8` repo to track your changes. Example command: `git checkout -b s15-assignment`
 2. Complete the activity above
 3. Answer the questions above _in-line in this README.md file_
-4. Record a Loom video reviewing the changes you made for this assignment and your comparison of the flows (Breakout Room Part #2 - Task 3).
+4. Record a Loom video reviewing the Simple Agent you built for Activity #1 and the results.
 5. Commit, and push your changes to your `origin` repository. _NOTE: Do not merge it into your main branch._
 6. Make sure to include all of the following on your Homework Submission Form:
     + The GitHub URL to the `15_A2A_LANGGRAPH` folder _on your assignment branch (not main)_
     + The URL to your Loom Video
-    + Your Three lessons learned/not yet learned
+    + Your Three Lessons Learned/Not Yet Learned
     + The URLs to any social media posts (LinkedIn, X, Discord, etc.) ⬅️ _easy Extra Credit points!_
 
-### OPTIONAL: Advanced Build Assignment _(Can be done in lieu of the Main Homework Assignnment)_
+### OPTIONAL: 🚧 Advanced Build Assignment 🚧
+<details>
+  <summary>(<i>Open this section for the submission instructions.</i>)</summary>
 
 Follow these steps to prepare and submit your homework assignment:
-1. Create a branch of your `AIE7` repo to track your changes. Example command: `git checkout -b s015-assignment`
+1. Create a branch of your `AIE8` repo to track your changes. Example command: `git checkout -b s015-assignment`
 2. Complete the requirements for the Advanced Build
 3. Record a Loom video reviewing the agent you built and demostrating in action
 4. Commit, and push your changes to your `origin` repository. _NOTE: Do not merge it into your main branch._
 5. Make sure to include all of the following on your Homework Submission Form:
     + The GitHub URL to the `15_A2A_LANGGRAPH` folder _on your assignment branch (not main)_
     + The URL to your Loom Video
-    + Your Three lessons learned/not yet learned
+    + Your Three Lessons Learned/Not Yet Learned
     + The URLs to any social media posts (LinkedIn, X, Discord, etc.) ⬅️ _easy Extra Credit points!_
-=======
+</details>
