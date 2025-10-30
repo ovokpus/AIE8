@@ -83,33 +83,33 @@ In simpler terms:
 
 # Submitting You Homework
 
-## Main Homework Assignment
+## 📝 Main Homework Assignment
 
 Follow these steps to prepare and submit your homework assignment:
-1. Create a branch of your `AIE7` repo to track your changes. Example command: `git checkout -b s16-assignment`
+1. Create a branch of your `AIE8` repo to track your changes. Example command: `git checkout -b s16-assignment`
 2. Respond to the questions in the `Prototyping_LangChain_Application_with_Production_Minded_Changes_Assignment.ipynb` notebook:
-    + Edit the markdown cells with the questions then enter your responses
-    + NOTE: Remember to create a header (example: `##### ✅ Answer:`) to help the grader find your responses
 3. Complete the activities in the notebook
 4. Commit, and push your completed notebook to your `origin` repository. _NOTE: Do not merge it into your main branch_
 5. Record a Loom video reviewing:
     + the caching and guardrail concepts you have learned
     + the content of your completed notebook
 6. Make sure to include all of the following on your Homework Submission Form:
-    + The GitHub URL to the `16_LLMOps` folder _on your assignment branch (not main)_
+    + The GitHub URL to the `16_Production_RAG_and_Guardrails` folder _on your assignment branch (not main)_
     + The URL to your Loom Video
-    + Your Three lessons learned/not yet learned
+    + Your Three Lessons Learned/Not Yet Learned
     + The URLs to any social media posts (LinkedIn, X, Discord, etc.) ⬅️ _easy Extra Credit points!_
 
-## OPTIONAL: Advanced Build Assignment _(Can be done in lieu of the Main Homework Assignnment)_
+## 🚧 Optional Advanced Build Assignment 🚧
+<details>
+  <summary>(<i>Open this section for the submission instructions.</i>)</summary>
 
 Follow these steps to prepare and submit your homework assignment:
-1. Create a branch of your `AIE7` repo to track your changes. Example command: `git checkout -b s16-assignment`
+1. Create a branch of your `AIE8` repo to track your changes. Example command: `git checkout -b s16-assignment`
 2. Create a locally running application (through Docker) that integrates a more intelligent caching process
 3. Commit, and push your application code to your `origin` repository. _NOTE: Do not merge it into your main branch_
 4. Record a Loom video reviewing your application
 5. Make sure to include all of the following on your Homework Submission Form:
-    + The GitHub URL to the `16_LLMOps` folder _on your assignment branch_
+    + The GitHub URL to the `16_Production_RAG_and_Guardrails` folder _on your assignment branch_
     + The URL to your Loom Video
-    + Your Three lessons learned/not yet learned
+    + Your Three Lessons Learned/Not Yet Learned
     + The URLs to any social media posts (LinkedIn, X, Discord, etc.) ⬅️ _easy Extra Credit points!_
