@@ -32,11 +32,24 @@ uv sync
 
 ### 2. Configure Guardrails API
 
+**⚠️ Note:** The `guardrails configure` CLI command has a bug in version 0.5.14. Use the workaround script instead:
+
 ```bash
-uv run guardrails configure
+uv run python configure_guardrails.py
 ```
 
-Provide your Guardrails AI API key, found [here](https://hub.guardrailsai.com/keys).
+Or provide the API key directly:
+```bash
+uv run python configure_guardrails.py YOUR_API_KEY_HERE
+```
+
+Or set it via environment variable:
+```bash
+export GUARDRAILS_API_KEY=your_api_key_here
+uv run python configure_guardrails.py
+```
+
+Get your Guardrails AI API key from [here](https://hub.guardrailsai.com/keys).
 
 ### 3. Install Required Guards
 
