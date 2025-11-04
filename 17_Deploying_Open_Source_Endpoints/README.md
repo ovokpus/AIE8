@@ -17,7 +17,7 @@
 In today's assignment, we'll be creating Together AI endpoints, and then building an Agentic RAG application.
 
 - 🤝 Breakout Room #1
-    - Set-up Open Source Endpoint (Instructions [here](./ENDPOINT_SETUP.md))
+    - Set-up Open Source Endpoint (Instructions [here](./ENDPOINT_SETUP.md)) ((This process may take 15-20min.))
     - Test Endpoint and Embeddings with the `endpoint_slammer.ipynb` notebook.
 
 - 🤝 Breakout Room #2
